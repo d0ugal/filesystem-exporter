@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.123](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.122...v2.1.123) (2026-12-03)
+
+
+### Bug Fixes
+
+* update google.golang.org/genproto/googleapis/api digest to 22e8acf ([#1166](https://github.com/d0ugal/filesystem-exporter/issues/1166)) ([211b918](https://github.com/d0ugal/filesystem-exporter/commit/211b918a2facb45b03d885849ebddb0b552f8d35))
+* update google.golang.org/genproto/googleapis/api digest to 28d205f ([#1163](https://github.com/d0ugal/filesystem-exporter/issues/1163)) ([6a15c6b](https://github.com/d0ugal/filesystem-exporter/commit/6a15c6bf0eff839d879a9eaa224a877cf9bd870e))
+* update google.golang.org/genproto/googleapis/rpc digest to 22e8acf ([#1167](https://github.com/d0ugal/filesystem-exporter/issues/1167)) ([c0ca5db](https://github.com/d0ugal/filesystem-exporter/commit/c0ca5db7d441279a36ea95f12eb5693fb3a1904b))
+* update google.golang.org/genproto/googleapis/rpc digest to 28d205f ([#1164](https://github.com/d0ugal/filesystem-exporter/issues/1164)) ([e0b4c25](https://github.com/d0ugal/filesystem-exporter/commit/e0b4c250692e68ca5d7057a164b488ee3d7bd61d))
+
 ## [2.1.122](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.121...v2.1.122) (2026-12-01)
 
 
