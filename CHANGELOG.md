@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.124](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.123...v2.1.124) (2026-12-04)
+
+
+### Bug Fixes
+
+* update opentelemetry-go monorepo to v1.48.0 ([#1170](https://github.com/d0ugal/filesystem-exporter/issues/1170)) ([d8a8eb9](https://github.com/d0ugal/filesystem-exporter/commit/d8a8eb988eb2d63879418be3e694b61766bd6a2f))
+
 ## [2.1.123](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.122...v2.1.123) (2026-12-03)
 
 
