@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.125](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.124...v2.1.125) (2026-12-06)
+
+
+### Bug Fixes
+
+* update module golang.org/x/crypto to v0.60.0 ([#1174](https://github.com/d0ugal/filesystem-exporter/issues/1174)) ([411f90b](https://github.com/d0ugal/filesystem-exporter/commit/411f90b212524816aeafe9e4b9d01c743bf87940))
+* update opentelemetry-go-contrib monorepo to v0.73.0 ([#1176](https://github.com/d0ugal/filesystem-exporter/issues/1176)) ([5c78e29](https://github.com/d0ugal/filesystem-exporter/commit/5c78e29a3f07603a076957e81425461953f874b9))
+
 ## [2.1.124](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.123...v2.1.124) (2026-12-04)
 
 
