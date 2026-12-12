@@ -5,6 +5,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.126](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.125...v2.1.126) (2026-12-12)
+
+
+### Bug Fixes
+
+* update google.golang.org/genproto/googleapis/api digest to ec42e8b ([#1182](https://github.com/d0ugal/filesystem-exporter/issues/1182)) ([7772036](https://github.com/d0ugal/filesystem-exporter/commit/777203681305bc98ba876794d7e5efede76e4ccb))
+* update google.golang.org/genproto/googleapis/rpc digest to ec42e8b ([#1183](https://github.com/d0ugal/filesystem-exporter/issues/1183)) ([066714a](https://github.com/d0ugal/filesystem-exporter/commit/066714adb86d7518b40328083b3c1858d2674b4b))
+* update module github.com/bytedance/sonic to v1.16.0 ([#1178](https://github.com/d0ugal/filesystem-exporter/issues/1178)) ([7cd73aa](https://github.com/d0ugal/filesystem-exporter/commit/7cd73aaa31a42b6e6e1023090d5b95493543e120))
+* update module go.mongodb.org/mongo-driver/v2 to v2.10.2 ([#1188](https://github.com/d0ugal/filesystem-exporter/issues/1188)) ([8fa7ba8](https://github.com/d0ugal/filesystem-exporter/commit/8fa7ba856ea95a899c50d2ce78ee53984ed0aa2a))
+* update module go.mongodb.org/mongo-driver/v2 to v2.11.0 ([#1191](https://github.com/d0ugal/filesystem-exporter/issues/1191)) ([78b2607](https://github.com/d0ugal/filesystem-exporter/commit/78b2607b92372c6cce424ae4165fc38c4364388a))
+* update module go.opentelemetry.io/proto/otlp to v1.12.0 ([#1192](https://github.com/d0ugal/filesystem-exporter/issues/1192)) ([6133c72](https://github.com/d0ugal/filesystem-exporter/commit/6133c722611b9ef6dee422f58151af3b641c1128))
+* update module golang.org/x/arch to v0.34.0 ([#1193](https://github.com/d0ugal/filesystem-exporter/issues/1193)) ([a15ebef](https://github.com/d0ugal/filesystem-exporter/commit/a15ebef668b8381858aaeef03ceb00bfcc7a46ed))
+* update module golang.org/x/crypto to v0.61.0 ([#1195](https://github.com/d0ugal/filesystem-exporter/issues/1195)) ([dda83a1](https://github.com/d0ugal/filesystem-exporter/commit/dda83a11e7c5f79470e14f6b5bb66702ed5bb8d6))
+* update module golang.org/x/net to v0.65.0 ([#1196](https://github.com/d0ugal/filesystem-exporter/issues/1196)) ([57853f9](https://github.com/d0ugal/filesystem-exporter/commit/57853f95a8eacb5846a5fb5d5a0775a94c7c84c9))
+* update module google.golang.org/grpc to v1.85.1 ([#1189](https://github.com/d0ugal/filesystem-exporter/issues/1189)) ([2b2bd8e](https://github.com/d0ugal/filesystem-exporter/commit/2b2bd8e3932043ba03cef963a9e3f786920de926))
+* update module google.golang.org/grpc to v1.86.0 ([#1197](https://github.com/d0ugal/filesystem-exporter/issues/1197)) ([992323e](https://github.com/d0ugal/filesystem-exporter/commit/992323ee5aef0b6dca8e91c93fa3a45d160c6886))
+
 ## [2.1.125](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.124...v2.1.125) (2026-12-06)
 
 
