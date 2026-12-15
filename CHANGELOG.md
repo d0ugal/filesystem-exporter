@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.127](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.126...v2.1.127) (2026-12-15)
+
+
+### Bug Fixes
+
+* update google.golang.org/genproto/googleapis/api digest to 5f09e1c ([#1201](https://github.com/d0ugal/filesystem-exporter/issues/1201)) ([cc26e08](https://github.com/d0ugal/filesystem-exporter/commit/cc26e0828c0a6415daac2f197f8dc063bf8af04d))
+* update google.golang.org/genproto/googleapis/rpc digest to 5f09e1c ([#1203](https://github.com/d0ugal/filesystem-exporter/issues/1203)) ([c60e0dc](https://github.com/d0ugal/filesystem-exporter/commit/c60e0dc83c43b062b8851e50ce4dc23992d858ce))
+* update module github.com/klauspost/compress to v1.21.0 ([#1204](https://github.com/d0ugal/filesystem-exporter/issues/1204)) ([241f7a1](https://github.com/d0ugal/filesystem-exporter/commit/241f7a1f7aa7985a42c15170d0f42e296b24c272))
+
 ## [2.1.126](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.125...v2.1.126) (2026-12-12)
 
 
