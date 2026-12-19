@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.128](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.127...v2.1.128) (2026-12-19)
+
+
+### Bug Fixes
+
+* update module github.com/gabriel-vasile/mimetype to v1.4.17 ([#1214](https://github.com/d0ugal/filesystem-exporter/issues/1214)) ([1d5e5b5](https://github.com/d0ugal/filesystem-exporter/commit/1d5e5b5c28fe42fb9e05df9955dab3195fd98a13))
+* update module github.com/grpc-ecosystem/grpc-gateway/v2 to v2.35.0 ([#1213](https://github.com/d0ugal/filesystem-exporter/issues/1213)) ([80eea83](https://github.com/d0ugal/filesystem-exporter/commit/80eea83a418e39f9a9532e6b5e413b09d2478d9b))
+* update module golang.org/x/crypto to v0.62.0 ([#1208](https://github.com/d0ugal/filesystem-exporter/issues/1208)) ([ea6aa57](https://github.com/d0ugal/filesystem-exporter/commit/ea6aa572ab67a9606061d5497ac58384f3aafee1))
+
 ## [2.1.127](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.126...v2.1.127) (2026-12-15)
 
 
