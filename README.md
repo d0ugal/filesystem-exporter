@@ -135,6 +135,12 @@ spec:
           type: Directory
 ```
 
+## Grafana Dashboard
+
+![Filesystem Exporter dashboard](dashboards/filesystem-exporter.png)
+
+An example dashboard is in [`dashboards/filesystem-exporter.json`](dashboards/filesystem-exporter.json). In Grafana, go to **Dashboards > New > Import**, upload the file and choose your Prometheus-compatible data source. The `job` variable is filled in from your scrape configuration.
+
 ## Development
 
 ### Prerequisites
