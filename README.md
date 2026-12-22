@@ -6,19 +6,37 @@ A lightweight Go-based metrics collection service for Prometheus that monitors f
 
 ## Metrics
 
-### Filesystem Metrics
-- `filesystem_exporter_volume_size_bytes`: Total size of filesystem in bytes
-- `filesystem_exporter_volume_available_bytes`: Available space on filesystem in bytes
-- `filesystem_exporter_volume_used_ratio`: Ratio of used space (0.0 to 1.0)
-
-### Directory Metrics
-- `filesystem_exporter_directory_size_bytes`: Size of directory in bytes
-
-### Collection Metrics
-- `filesystem_exporter_collection_duration_seconds`: Duration of collection in seconds
-- `filesystem_exporter_collection_success_total`: Total number of successful collections
-- `filesystem_exporter_collection_failed_total`: Total number of failed collections
-- `filesystem_exporter_collection_total`: Total number of collections (successful and failed)
+| Metric | Type | Labels | Description |
+| --- | --- | --- | --- |
+| `filesystem_exporter_volume_size_bytes` | gauge | `device`, `mount_point`, `volume` | Volume size in bytes |
+| `filesystem_exporter_volume_available_bytes` | gauge | `device`, `mount_point`, `volume` | Volume available space in bytes |
+| `filesystem_exporter_volume_used_ratio` | gauge | `device`, `mount_point`, `volume` | Volume used space ratio (0-1) |
+| `filesystem_exporter_directory_size_bytes` | gauge | `group`, `directory`, `mode`, `subdirectory_level` | Directory size in bytes |
+| `filesystem_exporter_collection_duration_seconds` | gauge | `group`, `interval_seconds`, `type` | Duration of last collection in seconds |
+| `filesystem_exporter_collection_success_total` | counter | `group`, `interval_seconds`, `type` | Total number of successful collections |
+| `filesystem_exporter_collection_failed_total` | counter | `group`, `interval_seconds`, `type` | Total number of failed collections |
+| `filesystem_exporter_collection_total` | counter | `group`, `interval_seconds`, `type` | Total number of collections (successful and failed) |
+| `filesystem_exporter_collection_interval_seconds` | gauge | `group`, `type` | Collection interval in seconds |
+| `filesystem_exporter_collection_timestamp` | gauge | `group`, `interval_seconds`, `type` | Timestamp of collection |
+| `filesystem_directories_failed_total` | counter | `group`, `reason` | Total number of failed directory operations |
+| `filesystem_exporter_du_lock_wait_duration_seconds` | gauge | `group`, `path` | Duration waiting for du lock |
+| `filesystem_exporter_directories_processed_total` | counter | `group`, `method` | Total number of directories processed |
+| `filesystem_exporter_queue_depth` | gauge | `queue_type` | Current queue depth |
+| `filesystem_exporter_queue_wait_seconds` | gauge | `queue_type` | Time jobs wait in queue |
+| `filesystem_exporter_collection_active` | gauge | `queue_type` | Currently running collection (1 if active, 0 if idle) |
+| `filesystem_exporter_collection_skipped_total` | counter | `queue_type`, `item_name`, `reason` | Total number of skipped collections |
+| `filesystem_exporter_goroutines` | gauge | - | Number of goroutines (for debugging) |
+| `filesystem_exporter_job_cpu_user_seconds` | gauge | `job_type`, `job_name` | User CPU time per job |
+| `filesystem_exporter_job_cpu_system_seconds` | gauge | `job_type`, `job_name` | System CPU time per job |
+| `filesystem_exporter_job_memory_allocated_bytes` | gauge | `job_type`, `job_name` | Memory allocated during job |
+| `filesystem_exporter_job_memory_peak_bytes` | gauge | `job_type`, `job_name` | Peak memory usage during job |
+| `filesystem_exporter_job_iowait_seconds` | gauge | `job_type`, `job_name` | I/O wait time per job (if available) |
+| `filesystem_exporter_process_cpu_user_seconds_total` | counter | - | Total user CPU time |
+| `filesystem_exporter_process_cpu_system_seconds_total` | counter | - | Total system CPU time |
+| `filesystem_exporter_process_memory_alloc_bytes` | gauge | - | Current memory allocated |
+| `filesystem_exporter_process_memory_sys_bytes` | gauge | - | Memory obtained from OS |
+| `filesystem_exporter_process_num_gc` | gauge | - | Number of GC cycles |
+| `filesystem_exporter_collection_timeout_seconds` | gauge | `item_name`, `item_type` | Configured timeout per item |
 
 ### Endpoints
 - `GET /`: HTML dashboard with service status and metrics information
