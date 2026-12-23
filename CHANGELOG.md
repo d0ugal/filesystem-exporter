@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.129](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.128...v2.1.129) (2026-12-23)
+
+
+### Bug Fixes
+
+* update module github.com/pandatix/go-abnf to v0.6.0 ([#1225](https://github.com/d0ugal/filesystem-exporter/issues/1225)) ([60ad7d9](https://github.com/d0ugal/filesystem-exporter/commit/60ad7d98ab23625f7a0af67e74bc796248b85bc8))
+
 ## [2.1.128](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.127...v2.1.128) (2026-12-22)
 
 
