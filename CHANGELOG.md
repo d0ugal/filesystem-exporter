@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.130](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.129...v2.1.130) (2026-12-24)
+
+
+### Bug Fixes
+
+* update module github.com/cenkalti/backoff/v7 to v7.1.1 ([#1229](https://github.com/d0ugal/filesystem-exporter/issues/1229)) ([0aef6d0](https://github.com/d0ugal/filesystem-exporter/commit/0aef6d066fba7d8dfe329b3a1e2adfe6f485d45b))
+* update module github.com/grafana/pyroscope-go/godeltaprof to v0.1.13 ([#1230](https://github.com/d0ugal/filesystem-exporter/issues/1230)) ([d3c0ac4](https://github.com/d0ugal/filesystem-exporter/commit/d3c0ac4664ccd1e75ea8c6657abdb2f256ee053e))
+* update module github.com/prometheus/common to v0.75.0 ([#1232](https://github.com/d0ugal/filesystem-exporter/issues/1232)) ([55cecc5](https://github.com/d0ugal/filesystem-exporter/commit/55cecc5a6e8067ad9d4c6aa0ab8b68fe7871f991))
+
 ## [2.1.129](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.128...v2.1.129) (2026-12-23)
 
 
