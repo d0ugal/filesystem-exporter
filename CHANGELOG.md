@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.131](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.130...v2.1.131) (2026-12-26)
+
+
+### Bug Fixes
+
+* update module github.com/bytedance/gopkg to v0.2.0 ([#1236](https://github.com/d0ugal/filesystem-exporter/issues/1236)) ([5824596](https://github.com/d0ugal/filesystem-exporter/commit/5824596f5e1242ed52d1beae0894939a10e65036))
+* update module github.com/cenkalti/backoff/v7 to v7.1.3 ([#1235](https://github.com/d0ugal/filesystem-exporter/issues/1235)) ([300259c](https://github.com/d0ugal/filesystem-exporter/commit/300259cad4f8fec0faa64c2433472344cb817804))
+* update module github.com/gin-gonic/gin to v1.13.0 ([#1238](https://github.com/d0ugal/filesystem-exporter/issues/1238)) ([0d4dea9](https://github.com/d0ugal/filesystem-exporter/commit/0d4dea9e47af307f9f9633bf7a5fbedc0e2ebf8e))
+
 ## [2.1.130](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.129...v2.1.130) (2026-12-24)
 
 
