@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   filesystem-exporter:
-    image: ghcr.io/d0ugal/filesystem-exporter:latest@sha256:9f2f69d9cd86d8d3eb0c953e0184107fa42e5b60549b21538cbff5c9a9600ca1
+    image: ghcr.io/d0ugal/filesystem-exporter:latest@sha256:e73a35a7d3f03cf11a63dfb0d4431399baaec8e92777d555e535aa9a70a32e9c
     container_name: filesystem-exporter
     ports:
       - "8080:8080"
