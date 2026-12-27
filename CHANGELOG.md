@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.132](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.131...v2.1.132) (2026-12-27)
+
+
+### Bug Fixes
+
+* update module github.com/cenkalti/backoff/v7 to v7.1.5 ([#1241](https://github.com/d0ugal/filesystem-exporter/issues/1241)) ([b03c8f9](https://github.com/d0ugal/filesystem-exporter/commit/b03c8f97b8caa10d6a6e24d7299452d73472a17b))
+
 ## [2.1.131](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.130...v2.1.131) (2026-12-26)
 
 
