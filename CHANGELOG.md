@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.133](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.132...v2.1.133) (2026-12-29)
+
+
+### Bug Fixes
+
+* update module github.com/d0ugal/promexporter to v1.14.79 ([#1245](https://github.com/d0ugal/filesystem-exporter/issues/1245)) ([1ef4e17](https://github.com/d0ugal/filesystem-exporter/commit/1ef4e1727beee40d3cca061faed9577a57efad20))
+* update module github.com/d0ugal/promexporter to v1.14.80 ([#1247](https://github.com/d0ugal/filesystem-exporter/issues/1247)) ([197308a](https://github.com/d0ugal/filesystem-exporter/commit/197308aa8c7b955ca5600992866a7cea51750ccd))
+
 ## [2.1.132](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.131...v2.1.132) (2026-12-27)
 
 
