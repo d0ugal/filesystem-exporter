@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.134](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.133...v2.1.134) (2026-12-30)
+
+
+### Bug Fixes
+
+* update module github.com/cloudwego/base64x to v0.1.8 ([#1250](https://github.com/d0ugal/filesystem-exporter/issues/1250)) ([20a3a52](https://github.com/d0ugal/filesystem-exporter/commit/20a3a5299ac6744ec457801e7522e5ff47aacf27))
+
 ## [2.1.133](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.132...v2.1.133) (2026-12-29)
 
 
