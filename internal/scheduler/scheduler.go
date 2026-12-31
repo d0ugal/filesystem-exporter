@@ -173,7 +173,7 @@ func (s *Scheduler) startFilesystemTicker(ctx context.Context, fs config.Filesys
 
 	// Initial collection - create a root span for it
 	spanCtx := context.WithoutCancel(ctx)
-	initCtx, initSpan := s.startSpan(spanCtx, "collection.cycle", trace.WithAttributes(
+	initCtx, initSpan := s.startSpan(spanCtx, "collection.cycle", trace.WithNewRoot(), trace.WithAttributes(
 		attribute.String("item.type", "filesystem"),
 		attribute.String("item.name", fs.Name),
 		attribute.Float64("interval_seconds", intervalDuration.Seconds()),
@@ -194,7 +194,7 @@ func (s *Scheduler) startFilesystemTicker(ctx context.Context, fs config.Filesys
 			case <-ticker.C:
 				// Create a new root span for each collection cycle
 				cycleCtx := context.WithoutCancel(ctx)
-				cycleCtx, cycleSpan := s.startSpan(cycleCtx, "collection.cycle", trace.WithAttributes(
+				cycleCtx, cycleSpan := s.startSpan(cycleCtx, "collection.cycle", trace.WithNewRoot(), trace.WithAttributes(
 					attribute.String("item.type", "filesystem"),
 					attribute.String("item.name", fs.Name),
 					attribute.Float64("interval_seconds", intervalDuration.Seconds()),
@@ -241,7 +241,7 @@ func (s *Scheduler) startDirectoryTicker(ctx context.Context, name string, dir c
 
 	// Initial collection - create a root span for it
 	initCtx := context.WithoutCancel(ctx)
-	initCtx, initSpan := s.startSpan(initCtx, "collection.cycle", trace.WithAttributes(
+	initCtx, initSpan := s.startSpan(initCtx, "collection.cycle", trace.WithNewRoot(), trace.WithAttributes(
 		attribute.String("item.type", "directory"),
 		attribute.String("item.name", name),
 		attribute.Float64("interval_seconds", intervalDuration.Seconds()),
@@ -262,7 +262,7 @@ func (s *Scheduler) startDirectoryTicker(ctx context.Context, name string, dir c
 			case <-ticker.C:
 				// Create a new root span for each collection cycle
 				cycleCtx := context.WithoutCancel(ctx)
-				cycleCtx, cycleSpan := s.startSpan(cycleCtx, "collection.cycle", trace.WithAttributes(
+				cycleCtx, cycleSpan := s.startSpan(cycleCtx, "collection.cycle", trace.WithNewRoot(), trace.WithAttributes(
 					attribute.String("item.type", "directory"),
 					attribute.String("item.name", name),
 					attribute.Float64("interval_seconds", intervalDuration.Seconds()),
