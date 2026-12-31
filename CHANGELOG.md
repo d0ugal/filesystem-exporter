@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.135](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.134...v2.1.135) (2026-12-31)
+
+
+### Bug Fixes
+
+* update module github.com/gin-contrib/sse to v1.3.0 ([#1254](https://github.com/d0ugal/filesystem-exporter/issues/1254)) ([5d46cd0](https://github.com/d0ugal/filesystem-exporter/commit/5d46cd07ed826dcfbce0626de5e8d4cbf48d1d37))
+
 ## [2.1.134](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.133...v2.1.134) (2026-12-30)
 
 
