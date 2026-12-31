@@ -2,6 +2,7 @@ package worker
 
 import (
 	"context"
+	"errors"
 	"fmt"
 	"log/slog"
 	"os"
@@ -17,6 +18,7 @@ import (
 	"filesystem-exporter/internal/queue"
 	"filesystem-exporter/internal/state"
 	"github.com/d0ugal/promexporter/tracing"
+	"github.com/prometheus/client_golang/prometheus"
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/codes"
 	"go.opentelemetry.io/otel/trace"
@@ -372,6 +374,11 @@ func (w *Worker) processDirectory(ctx context.Context, job queue.Job) error {
 			return fmt.Errorf("du command with depth failed: %w", err)
 		}
 
+		// Replace the group's series so deleted directories don't linger
+		group := prometheus.Labels{"group": job.Name}
+		w.metrics.DirectorySizeGauge.DeletePartialMatch(group)
+		w.metrics.DuLockWaitDurationGauge.DeletePartialMatch(group)
+
 		// Update metrics for each subdirectory found
 		for path, sizeKB := range subdirSizes {
 			sizeBytes := sizeKB * 1024
@@ -427,6 +434,25 @@ func (w *Worker) executeDfCommand(ctx context.Context, mountPoint string) ([]byt
 	return output, nil
 }
 
+// partialDuResult reports whether du failed only on some entries. It exits 1
+// for unreadable or vanished files but still prints the sizes it could read.
+func partialDuResult(ctx context.Context, err error, output []byte) bool {
+	var exitErr *exec.ExitError
+
+	return ctx.Err() == nil && errors.As(err, &exitErr) && exitErr.ExitCode() == 1 && len(output) > 0
+}
+
+// duError includes what du wrote to stderr, which says what it couldn't read.
+func duError(err error) string {
+	var exitErr *exec.ExitError
+	if errors.As(err, &exitErr) {
+		first, _, _ := strings.Cut(string(exitErr.Stderr), "\n")
+		return first
+	}
+
+	return err.Error()
+}
+
 // executeDuCommand executes the du command
 func (w *Worker) executeDuCommand(ctx context.Context, path string, timeout time.Duration) (int64, error) {
 	ctx, span := w.startSpan(ctx, "command.du", trace.WithAttributes(
@@ -449,7 +475,7 @@ func (w *Worker) executeDuCommand(ctx context.Context, path string, timeout time
 		attribute.Int("command.output_size_bytes", len(output)),
 	)
 
-	if err != nil {
+	if err != nil && !partialDuResult(timeoutCtx, err, output) {
 		if timeoutCtx.Err() == context.DeadlineExceeded {
 			span.SetAttributes(attribute.String("command.error_type", "timeout"))
 			slog.Error("du command timed out", "path", path, "duration", execDuration, "timeout", timeout)
@@ -458,6 +484,10 @@ func (w *Worker) executeDuCommand(ctx context.Context, path string, timeout time
 		span.RecordError(err)
 
 		return 0, err
+	}
+
+	if err != nil {
+		slog.Warn("du could not read everything, size is partial", "path", path, "error", duError(err))
 	}
 
 	// Parse output
@@ -501,7 +531,7 @@ func (w *Worker) executeDuCommandWithDepth(ctx context.Context, path string, max
 		attribute.Int("command.output_size_bytes", len(output)),
 	)
 
-	if err != nil {
+	if err != nil && !partialDuResult(timeoutCtx, err, output) {
 		if timeoutCtx.Err() == context.DeadlineExceeded {
 			span.SetAttributes(attribute.String("command.error_type", "timeout"))
 			slog.Error("du command with depth timed out", "path", path, "max_depth", maxDepth, "duration", execDuration, "timeout", timeout)
@@ -510,6 +540,10 @@ func (w *Worker) executeDuCommandWithDepth(ctx context.Context, path string, max
 		span.RecordError(err)
 
 		return nil, err
+	}
+
+	if err != nil {
+		slog.Warn("du could not read everything, sizes are partial", "path", path, "error", duError(err))
 	}
 
 	// Parse output to extract all subdirectory sizes
