@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.136](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.135...v2.1.136) (2027-01-01)
+
+
+### Bug Fixes
+
+* keep partial du results and drop deleted directories ([450e3b7](https://github.com/d0ugal/filesystem-exporter/commit/450e3b7887aae106e009cb5fecc763ca846e3732))
+* start a new trace for each collection cycle ([31d6a60](https://github.com/d0ugal/filesystem-exporter/commit/31d6a606201f596354f4eb86d0dc0aeefa259382))
+
 ## [2.1.135](https://github.com/d0ugal/filesystem-exporter/compare/v2.1.134...v2.1.135) (2026-12-31)
 
 
